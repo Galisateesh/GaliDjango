@@ -1,0 +1,18 @@
+#maine{
+    margin-left: 25%;
+    margin-top:30px;
+    border:10px solid rgb(14, 14, 15);
+    width:50%;
+}
+h1{
+    text-align: center;
+}
+.btn{
+    margin-top: 30px;
+    margin-right:80%;
+    padding:10px;
+    border: 2px solid black;
+}
+.fimag{
+    margin-left: 25%;
+}
